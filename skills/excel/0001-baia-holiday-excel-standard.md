@@ -4,7 +4,7 @@ title: Baia Holiday Excel UX-UI & Data Standard
 category: excel-rms
 version: 1.0
 owner: revenue-cpu
-description: Crea, ristruttura e standardizza i file Excel operativi e RMS di Baia Holiday (listini, matrici rate, log modifiche, database sistemazioni e reportistica). Usa questa skill ogni volta che l'utente chiede di creare un nuovo foglio Excel aziendale, pulire o allineare un export Protel/OTA/JV al File Master, o aggiornare i file dell'ecosistema 2027.
+description: Crea, ristruttura e standardizza i file Excel operativi e RMS di Baia Holiday (listini, associazioni rate, log modifiche, log issue, min stay management,  database sistemazioni e reportistica). Usa questa skill ogni volta che l'utente chiede di creare un nuovo foglio Excel aziendale, pulire o allineare un export Protel/OTA/JV al File Master, o aggiornare i file dell'ecosistema 2027.
 ---
 
 # Baia Holiday Excel UX-UI & Data Standard
