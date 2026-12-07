@@ -1,0 +1,7 @@
+C:\Users\Ravenue\LAVORO\02-BH-AI-WORKSPACE\02-DOCS\04-CHAT-CONTEXT\
+├── ACTIVE-CONTEXT.md                 <-- Sempre l'ultimo contesto pronto da allegare
+├── 01-BH-RMS\                        <-- Sviluppo SaaS 001-BH-RMS (DB, FastAPI, Next.js)
+│   ├── 000001-context.md
+│   └── 000002-context.md
+├── 02-REVENUE-OPERATIONS\            <-- Analisi listini 2027, Protel, benchmark Excel
+└── 03-WORKSPACE-SKILLS\              <-- Governance, nuove skills, setup Claude Code
