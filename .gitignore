@@ -1,0 +1,21 @@
+﻿# Cartelle dati e sandbox locali (mai su GitHub)
+05-INPUT-DATA/
+06-OUTPUT-DELIVERABLES/
+07-SANDBOX-LAB/
+
+# File temporanei Office / Excel
+~$*.xlsx
+~$*.xls
+~$*.docx
+
+# Ambienti virtuali e cache Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credenziali, chiavi API e file di sistema
+.env
+.env.*
+.DS_Store
+Thumbs.db
