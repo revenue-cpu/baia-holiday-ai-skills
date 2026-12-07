@@ -9,7 +9,7 @@ Questo repository funge da **SDK operativo e Knowledge Layer**: contiene le comp
 ## 1. Principi Architetturali
 1. **Separazione netta tra Code/Context e Data/State:** le directory da `01` a `04` sono versionate su GitHub; le directory da `05` a `07` (`INPUT`, `OUTPUT`, `SANDBOX`) sono strettamente locali ed escluse tramite `.gitignore`.
 2. **Disaccoppiamento tra SDK e Prodotti Software:** le applicazioni di produzione (es. `001-BH-RMS`) risiedono in repository dedicati sotto `../03-PROGETTI/` per pipeline CI/CD indipendenti (Railway / Vercel).
-3. **Esecuzione Deterministica:** gli agenti AI generano ed eseguono script Python validati in `03-TOOLS-SCTIPTSo applicando i Quality Gate prima di rilasciare qualsiasi deliverable.
+3. **Esecuzione Deterministica:** gli agenti AI generano ed eseguono script Python validati in `03-TOOLS-SCRIPTS/`, applicando i Quality Gate prima di rilasciare qualsiasi deliverable.
 4. **Portabilità Totale:** uso esclusivo di percorsi relativi (`pathlib.Path`) per garantire l'esecuzione identica su workstation locale, rete aziendale o cloud.
 
 ---
